@@ -1,5 +1,3 @@
-#👋 Hola, soy Omar
-
 Software Engineer en formación  
 La Paz, BCS  
 Enfocado en C++, Python, Html/Css/JavaScript y Linux. 
