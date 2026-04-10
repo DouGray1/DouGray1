@@ -12,13 +12,13 @@ Actualmente estoy construyendo proyectos para mejorar mis habilidades y formar u
 ---
 
 ## Tecnologías
-![C++]
-![Python]
-![Linux]
-![Git]
-![Html]
-![Css]
-![JavaScript]
+C++
+Python
+Linux
+Git
+Html
+Css
+JavaScript
 
 ---
 
