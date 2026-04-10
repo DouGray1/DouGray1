@@ -1,16 +1,43 @@
-## Hi there 👋
+#👋 Hola, soy Omar
 
-<!--
-**DouGray1/DouGray1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer en formación  
+La Paz, BCS  
+Enfocado en C++, Python, Html/Css y Linux.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí:
+
+Soy estudiante de ingeniería en software enfocado en desarrollar lógica, sistemas y proyectos prácticos.  
+Actualmente estoy construyendo proyectos para mejorar mis habilidades y formar un portafolio sólido.
+
+---
+
+## Tecnologías
+![C++]
+![Python]
+![Linux]
+![Git]
+![Html]
+![Css]
+![JavaScript]
+
+---
+
+## Proyectos: 
+- Cajero automático en C++
+- Programas de lógica matemática
+- Scripts en Linux
+
+---
+
+## Mi Objetivo:
+Convertirme en desarrollador profesional y dominar sistemas, desarrollo web, programación y seguridad informática.
+
+---
+
+## Actualmente:
+- Aprendiendo más C++
+- Mejorando lógica de programación
+- Construyendo proyectos reales
+- Aprendiendo mas de Html/Css/JavaScript
