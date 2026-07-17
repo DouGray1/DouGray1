@@ -19,6 +19,8 @@ Git
 Html
 Css
 JavaScript
+AJAX PHP
+MySQL
 
 ---
 
