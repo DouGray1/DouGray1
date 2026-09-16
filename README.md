@@ -26,6 +26,7 @@ MySQL
 
 ## Proyectos: 
 - Cajero automático en C++
+- Sistema de Inventario en C++
 - Programas de lógica matemática
 - Scripts en Linux
 
